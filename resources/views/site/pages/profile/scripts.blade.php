@@ -1,0 +1,40 @@
+@section('scripts')
+<!-- JavaScript Libraries -->
+    <script src="{{asset('vendors/site/lib/jquery/jquery.min.js')}}"></script>
+    <script src="{{asset('vendors/site/lib/bootstrap/js/bootstrap.bundle.min.js')}}"></script>
+    <script src="{{asset('vendors/site/lib/easing/easing.min.js')}}"></script>
+    <script src="{{asset('vendors/site/lib/owlcarousel/owl.carousel.min.js')}}"></script>
+
+    <!-- Template Javascript -->
+    <script src="{{asset('vendors/site/js/main.js')}}"></script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+            $('#update_form').on('submit', function(event){
+                event.preventDefault();
+                $.ajax({
+                    headers: {
+                        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+                    },
+                    url:"{{ route('users.updateUser') }}",
+                    method:"POST",
+                    data:new FormData(this),
+                    dataType:"json",
+                    cache: false,
+                    contentType : false,
+                    processData: false,
+                    success:function(data)
+                    {
+                        toastr.success(data.original.data.message, 'Success!', {timeOut: 5000});
+                        //location.reload();
+                    },
+                    error: function(data) { 
+                        var error = data.responseJSON.errors;
+                        $.each(error, function(k, v) {
+                            toastr.error(v, 'Error!', {timeOut: 5000});
+                        });
+                    } 
+                })
+            });
+        });
+    </script>
+@endsection

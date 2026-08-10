@@ -1,0 +1,61 @@
+<?php
+
+return [
+    'user'=>[
+        'store'=>'User has been created successfully',
+        'notStored'=>'Problem, Can not create user,Try again',
+        'notFound'=>'Sorry, User Not found',
+        'updated'=>'User has been updated successfully',
+        'notUpdated'=>'Problem, Can not update user',
+        'deleted'=>'User has been deleted successfully',
+        'notDeleted'=>'Problem, Can not delete user',
+        'checkPassword'=>'Password incorrect, try again',
+        'passwordNotMatch'=>'New password does not match the confirm password',
+        'passwordChange'=>'Password has been changed successfully',
+        'passwordNoChange'=>'Sorry, Can not change password, Try again',
+        'mailNotSend'=>'Problem in sending mail, Try again',
+        'invalid'=>'Invalid email or password',
+        'failedTokenCreation'=>'Failed to create token'
+
+
+    ],
+
+    'logout.success' => 'logged out successfully',
+
+    'model.notFound' => ':model you are trying to search for not found',
+    'model.register' => ':model has been registered successfully',
+    'model.login' => ':model is Logged in successfully',
+    'model.reset' => ':model password is reset successfully',
+    'model.resetMail' => 'Reset link is sent to your email successfully',
+    'model.order' => 'تم ارسال طلبك بنجاح',
+    'model.contact' => 'تم ارسال رسالتك بنجاح',
+    'model.store' => ':model has been added successfully',
+    'model.assign' => 'تم الربط بنجاح',
+    'model.remove' => ':model has been deleted successfully',
+    'model.update' => ':model has been updated successfully',
+    'model.updateCart' => 'تم التعديل بنجاح',
+    'model.destroy' => 'تم المسح بنجاح',
+    'model.canceled' => 'تم الغاء الحجز بنجاح',
+    'model.address' => 'من فضلك يجب اضافة العنوان لحسابكم الشخصي',
+    'model.duplicate' => ':model has been duplicated successfully',
+    'model.subscribe' => ':model subscription has been created successfully',
+    'model.change' => ':model subscription has been changed successfully',
+    'model.renew' => ':model subscription has been renewed successfully',
+    'model.cancel' => ':model subscription has been canceled successfully',
+    'model.fail' => 'تم فشل العملية، حاول مرة أخري',
+    'pricesPeriodConflict' => 'Prices period conflict',
+    'programTemplate' => 'Program Details',
+    'lunchVoucher' => 'Lunch Voucher Details',
+    'siteVoucher' => 'Site Voucher Details',
+    'hotelVoucher' => 'Hotel Voucher Details',
+    'programSubject' => 'Program Details',
+    'mailNotSend'=>'Problem in sending mail, Try again',
+    'mailSend'=>'Mail is sent successfully',
+    'visitorTemplate' => 'Visitor Template',
+    'model.cart' => 'تم الاضافه الي السله بنجاح',
+    'model.wishlist' => 'تم الاضافه الي القائمة المفضلة بنجاح',
+    'model.subscriber' => 'تم الإشتراك بنجاح',
+    'model.updateUser' => 'تم التعديل بنجاح',
+    'model.updateOrder' => 'تم التعديل بنجاح',
+
+];
